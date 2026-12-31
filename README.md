@@ -1,3 +1,5 @@
+> **Based on [Pravin Mishra's EpicBook app](https://github.com/pravinmishraaws/theepicbook).** I didn't write the app. My part is the deployment: the Ansible roles in `ansible/`, the Azure DevOps pipeline in `azure-pipelines.yml`, and the pipeline triage script in `week-10/`. The Terraform is in [infra-epicbook](https://github.com/sundayinibehe75-afk/infra-epicbook).
+
 # The EpicBook! - Project Documentation
 
 ## 📌 Introduction
